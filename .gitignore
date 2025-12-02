@@ -1,0 +1,20 @@
+/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+.env
+/.idea/
+/.vscode/
+*.sqlite3
+
+# Data files
+/jumia_products_clean.csv
+/jumia_products_fixed.csv
+/jumia_products_clusters.csv
+
+# Cache/build
+/build/
+/dist/
+/node_modules/
